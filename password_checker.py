@@ -1,9 +1,9 @@
+import os
+
 password = input("Введите пароль: ")
 digits = 0
 uppers = 0
 common = []
-
-import os
 
 folder = os.path.dirname(__file__)
 path = os.path.join(folder, "common.txt")
